@@ -1,0 +1,37 @@
+notes:
+  - citation_key: yao2023tot
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2305.10601 on 2026-04-27.
+  - citation_key: sel2024aot
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2308.10379 on 2026-04-27.
+  - citation_key: zhou2024webarena
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2307.13854 on 2026-04-27.
+  - citation_key: qin2023toolllm
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2307.16789 on 2026-04-27.
+  - citation_key: zheng2023llmjudge
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2306.05685 on 2026-04-27.
+  - citation_key: liu2023geval
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2303.16634 on 2026-04-27.
+  - citation_key: touvron2023llama2
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2307.09288 on 2026-04-27.
+  - citation_key: rafailov2024dpo
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2305.18290 on 2026-04-27.
+  - citation_key: liu2023lostmiddle
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2307.03172 on 2026-04-27.
+  - citation_key: wang2024decodingtrust
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2306.11698 on 2026-04-27.
+  - citation_key: openai2024gpt4
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2303.08774 on 2026-04-27.
+  - citation_key: geminiteam2025gemini
+    source_type: arxiv
+    note: Verified from arXiv metadata for arXiv:2312.11805 on 2026-04-27.

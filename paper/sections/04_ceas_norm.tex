@@ -1,0 +1,24 @@
+\section{Proposed Norm: Claim--Evidence Alignment Statements}
+
+A Claim--Evidence Alignment Statement is a short table or paragraph that maps a
+central claim to four fields: claim, evidence, scope, and non-claims. The minimal
+template is shown in Table~\ref{tab:ceas-template}. The fields are intentionally
+plain. They are meant to be usable by authors without turning the paper into a
+checklist artifact.
+
+\begin{table}[t]
+\centering
+\caption{Minimal Claim--Evidence Alignment Statement template.}
+\label{tab:ceas-template}
+\input{generated/tables/ceas_template.tex}
+\end{table}
+
+The key field is not only evidence. A score, human evaluation, ablation, simulation,
+deployment study, or literature analysis matters because it licenses a particular
+inference under particular conditions. The scope field states those conditions. The
+non-claims field states stronger interpretations that the evidence does not establish.
+
+CEAS can fit in the main paper when a claim is central to the title, abstract, or
+introduction. Longer versions can appear in appendices when there are many claims,
+but the most prominent claims should not require readers to infer the scope from
+scattered experimental details.

@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install uv
+        uses: astral-sh/setup-uv@v3
+      - name: Set up Python
+        run: uv python install 3.11
+      - name: Install dependencies
+        run: uv sync --all-extras --no-editable
+      - name: Lint
+        run: uv run --no-sync ruff check src tests scripts
+      - name: Format check
+        run: uv run --no-sync ruff format --check src tests scripts
+      - name: Type check
+        run: uv run --no-sync mypy src/ceas
+      - name: Tests
+        run: uv run --no-sync pytest
+      - name: Asset build smoke
+        run: PYTHONPATH=src uv run --no-sync python scripts/05_build_paper_assets.py

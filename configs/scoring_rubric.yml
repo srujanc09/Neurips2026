@@ -1,0 +1,5 @@
+alignment_rating:
+  strong: Claim is specific, evidence directly tests it, and scope plus non-claims are stated.
+  partial: Evidence supports a narrower version of the claim and some scope is stated.
+  weak: Claim is broad, evidence supports a narrow proxy, and scope or non-claims are missing.
+  unclear: Claim or evidence mapping is ambiguous enough that the coder cannot rate confidently.

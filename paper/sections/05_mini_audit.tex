@@ -1,0 +1,40 @@
+\section{Illustrative Mini-Audit}
+
+To check whether the norm is useful in practice, we coded one central claim from
+each of 12 recent AI papers or technical reports. The unit of analysis is a claim,
+not a whole paper. Records were selected to span common claim types rather than to
+estimate prevalence in the literature. All 12 records were author-approved for paper
+use through the repository adjudication workflow.
+
+The frozen audit contains 12 records from 12 papers across 10 claim types. Eleven
+records were rated partially aligned and one was rated weakly aligned. All 12 records
+had partially stated scope. For non-claims, seven records were coded partial and five
+were coded no. Zero records were coded as reporting uncertainty for the central
+claim-evidence mapping. Table~\ref{tab:mini-audit-summary} summarizes the generated
+counts by claim type.
+
+\begin{table}[t]
+\centering
+\caption{Mini-audit summary generated from the approved audit records.}
+\label{tab:mini-audit-summary}
+\resizebox{\linewidth}{!}{\input{generated/tables/mini_audit_summary.tex}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\linewidth]{generated/figures/alignment_counts.pdf}
+\caption{Alignment ratings in the approved mini-audit.}
+\label{fig:alignment-counts}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.82\linewidth]{generated/figures/scope_nonclaims_reporting.pdf}
+\caption{Scope and non-claim reporting codes in the approved mini-audit.}
+\label{fig:scope-nonclaims}
+\end{figure}
+
+These results should be interpreted narrowly. They show that the proposed fields can
+make claim-evidence gaps visible in a small, inspectable set of examples. They do
+not show how common such gaps are across AI papers, and they do not rank the audited
+papers.

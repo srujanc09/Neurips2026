@@ -1,0 +1,25 @@
+\section{Current Practice: Scores Become Claims}
+
+AI evaluation papers already contain careful experimental work. The difficulty is
+that central claims can outgrow the evaluated setting. A planning or reasoning result
+may be stated as deliberate problem solving or enhanced exploration
+\citep{yao2023tot,sel2024aot}. Agent and tool-use systems may be described in terms
+of autonomy or API mastery while the supporting evidence is tied to constructed
+websites, task suites, tools, prompts, and budgets
+\citep{zhou2024webarena,qin2023toolllm}. LLM-as-judge papers may report useful
+agreement with human preferences or judgments while the claim depends on the rubric,
+domain, prompt, and judge model \citep{zheng2023llmjudge,liu2023geval}.
+
+The same pattern appears in safety, alignment, robustness, and general capability
+settings. Reports and papers can make claims about safe or helpful chat models,
+preference alignment, use of long contexts, trustworthiness, human-level benchmark
+performance, and multimodal capability \citep{touvron2023llama2,rafailov2024dpo,
+liu2023lostmiddle,wang2024decodingtrust,openai2024gpt4,geminiteam2025gemini}. The
+underlying evaluations may be valuable, but readers still need to know the domain,
+task distribution, model setting, prompt or harness, judge, modality, and conditions
+under which the claim is supported.
+
+The proposed norm addresses this communication gap. It does not say that authors
+should avoid broad claims. It says that when broad claims are made, the paper should
+state the evaluated scope and the non-claims that prevent benchmark results from
+being read as stronger evidence than they are.

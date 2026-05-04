@@ -1,0 +1,22 @@
+examples:
+  - example_id: reasoning_example
+    domain: reasoning
+    original_claim: Model X improves long-horizon reasoning.
+    aligned_claim: Model X obtains higher task-completion rates on the reported planning benchmarks.
+    evidence: Reported benchmark results compare Model X with the stated baseline under the paper's harness.
+    scope: The claim is scoped to the benchmark environments, prompts, tools, and interaction budget used in the evaluation.
+    non_claims: The evidence does not establish general reasoning, autonomous reliability, or deployment readiness outside those task distributions.
+  - example_id: llm_judge_example
+    domain: evaluation
+    original_claim: LLM judges provide reliable evaluation.
+    aligned_claim: The tested LLM judge agrees with human labels under the reported rubric and dataset.
+    evidence: Agreement statistics on the labeled evaluation set.
+    scope: The support applies to the sampled domain, rubric, label source, and judging protocol.
+    non_claims: The evidence does not establish universal evaluation validity or robustness under adversarial prompting.
+  - example_id: safety_example
+    domain: safety
+    original_claim: Model X is safer than prior systems.
+    aligned_claim: Model X has a lower violation rate on the reported safety evaluation suite.
+    evidence: Safety benchmark pass rates and human review outcomes reported by the authors.
+    scope: The support applies to the tested policy categories, prompts, model version, and review process.
+    non_claims: The evidence does not establish robust safety under adaptive misuse or all deployment contexts.

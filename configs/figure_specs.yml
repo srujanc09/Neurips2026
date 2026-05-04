@@ -1,0 +1,9 @@
+figures:
+  - id: ceas_flow
+    description: Claim-Evidence Alignment Statement inference chain.
+  - id: alignment_counts
+    description: Bar chart of alignment_rating counts.
+  - id: alignment_by_claim_type
+    description: Stacked counts of alignment rating by claim type.
+  - id: scope_nonclaims_reporting
+    description: Grouped bars for scope and non-claims reporting.

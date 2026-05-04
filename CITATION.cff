@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it using the metadata below."
+title: "AI Papers Should State What Their Evaluations Do and Do Not Support"
+authors:
+  - family-names: "Claim-Evidence Alignment Authors"
+version: "0.1.0"
+date-released: "2026-05-03"
+license: "MIT"
+repository-code: "https://example.com/claim-evidence-alignment"
+abstract: "Reproducible evidence package and paper assets for a NeurIPS Position Paper about Claim-Evidence Alignment Statements."

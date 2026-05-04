@@ -1,0 +1,130 @@
+columns:
+  - name: record_id
+    required: true
+    description: Unique audit row identifier.
+  - name: paper_id
+    required: true
+    description: Stable identifier for the paper or report.
+  - name: title
+    required: true
+    description: Paper or report title.
+  - name: authors
+    required: true
+    description: Author string as cited by the coder.
+  - name: year
+    required: true
+    description: Publication or release year.
+  - name: venue_or_source
+    required: true
+    description: Venue, arXiv, technical report source, or system-card source.
+  - name: paper_type
+    required: true
+    allowed_values:
+      - conference_paper
+      - journal_paper
+      - technical_report
+      - benchmark_paper
+      - position_paper
+      - system_card
+      - model_report
+      - other
+  - name: url_or_doi
+    required: true
+  - name: claim_text
+    required: true
+  - name: claim_location
+    required: true
+    allowed_values:
+      - title
+      - abstract
+      - introduction
+      - conclusion
+      - press_release_or_blog
+      - other
+  - name: claim_type
+    required: true
+    allowed_values:
+      - reasoning
+      - planning
+      - agent_autonomy
+      - tool_use
+      - safety
+      - alignment
+      - robustness
+      - fairness
+      - deployment_readiness
+      - general_capability
+      - llm_judge_quality
+      - multimodal_capability
+      - scientific_discovery
+      - other
+  - name: claim_strength
+    required: true
+    allowed_values: [narrow, moderate, broad, sweeping, unclear]
+  - name: evidence_text
+    required: true
+  - name: evidence_type
+    required: true
+    allowed_values:
+      - benchmark_score
+      - human_evaluation
+      - llm_as_judge
+      - ablation
+      - case_study
+      - simulation
+      - real_world_deployment
+      - theoretical_argument
+      - literature_synthesis
+      - other
+  - name: benchmark_or_eval_name
+    required: false
+  - name: scope_stated
+    required: true
+    allowed_values: [yes, partial, no, unclear]
+  - name: scope_text
+    required_when:
+      scope_stated: [yes, partial]
+  - name: non_claims_stated
+    required: true
+    allowed_values: [yes, partial, no, unclear]
+  - name: non_claims_text
+    required_when:
+      non_claims_stated: [yes, partial]
+  - name: uncertainty_reported
+    required: true
+    allowed_values: [yes, partial, no, not_applicable, unclear]
+  - name: uncertainty_text
+    required: false
+  - name: limitations_linked_to_claim
+    required: true
+    allowed_values: [yes, partial, no, unclear]
+  - name: alignment_rating
+    required: true
+    allowed_values: [strong, partial, weak, unclear]
+  - name: alignment_rationale
+    required: true
+  - name: coder
+    required: true
+  - name: coding_date
+    required: true
+  - name: include_in_main_paper
+    required: true
+  - name: notes
+    required: false
+  - name: coder_2
+    required: false
+    description: Optional second coder identifier.
+  - name: alignment_rating_coder_2
+    required: false
+    allowed_values: [strong, partial, weak, unclear]
+  - name: scope_stated_coder_2
+    required: false
+    allowed_values: [yes, partial, no, unclear]
+  - name: non_claims_stated_coder_2
+    required: false
+    allowed_values: [yes, partial, no, unclear]
+  - name: adjudicated_alignment_rating
+    required: false
+    allowed_values: [strong, partial, weak, unclear]
+  - name: adjudication_notes
+    required: false

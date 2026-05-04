@@ -1,0 +1,8 @@
+examples:
+  - example_id: reasoning_example
+    domain: reasoning
+    original_claim: Model X reasons better.
+    aligned_claim: Model X scores higher on benchmark Y.
+    evidence: Accuracy on benchmark Y.
+    scope: Benchmark Y under the reported prompt.
+    non_claims: Does not establish general reasoning.

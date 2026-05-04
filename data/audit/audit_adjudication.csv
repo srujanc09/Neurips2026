@@ -1,0 +1,13 @@
+record_id,verification_status,claim_verified,evidence_verified,scope_verified,non_claims_verified,citation_verified,approved_for_main_paper,reviewer,review_date,review_notes
+seed_tot_2023,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+seed_aot_2024,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+seed_webarena_2024,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+seed_toolllm_2023,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+seed_mtbench_2023,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+seed_geval_2023,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+main_llama2_2023,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+main_dpo_2024,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+main_lostmiddle_2023,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+main_decodingtrust_2024,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+main_gpt4_2024,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.
+main_gemini_2025,approved,true,true,true,true,true,true,human_author,2026-04-28,Author verified claim evidence scope non-claims and citation in conversation on 2026-04-28.

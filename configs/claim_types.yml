@@ -1,0 +1,15 @@
+claim_types:
+  - reasoning
+  - planning
+  - agent_autonomy
+  - tool_use
+  - safety
+  - alignment
+  - robustness
+  - fairness
+  - deployment_readiness
+  - general_capability
+  - llm_judge_quality
+  - multimodal_capability
+  - scientific_discovery
+  - other

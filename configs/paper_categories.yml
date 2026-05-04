@@ -1,0 +1,7 @@
+paper_buckets:
+  - reasoning_or_capability
+  - agent_or_tool_use
+  - llm_as_judge_or_evaluation
+  - safety_or_alignment
+  - robustness_or_distribution_shift
+  - deployment_or_real_world_readiness

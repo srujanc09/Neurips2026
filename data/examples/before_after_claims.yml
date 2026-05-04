@@ -1,0 +1,19 @@
+examples:
+  - example_id: reasoning_before_after
+    original_claim: Model X improves long-horizon reasoning.
+    aligned_claim: Model X improves task completion on the reported planning benchmarks.
+    evidence: Benchmark comparison under the paper's tool harness.
+    scope: Simulated tasks, specified prompts, and reported interaction budget.
+    non_claims: Does not establish general autonomous reasoning or real-world reliability.
+  - example_id: agent_before_after
+    original_claim: Agent Y achieves reliable autonomy.
+    aligned_claim: Agent Y completes more tasks in the reported web-navigation benchmark.
+    evidence: Task success rates in a simulated browser environment.
+    scope: Benchmark sites, allowed tools, prompt policy, and time budget.
+    non_claims: Does not establish safe or reliable open-ended deployment.
+  - example_id: judge_before_after
+    original_claim: LLM-as-judge is a trustworthy evaluator.
+    aligned_claim: The tested judge matches human labels on the evaluated rubric and dataset.
+    evidence: Agreement with human labels in the reported evaluation.
+    scope: Specific rubric, task domain, data sample, and judge prompt.
+    non_claims: Does not establish universal validity across domains or adversarial settings.
